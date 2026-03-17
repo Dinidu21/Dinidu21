@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fc466b,100:3f5efb&height=200&section=header&!&fontSize=50&fontAlign=50&fontAlignY=50&desc=I%27m%20Dinidu%20Sachintha&descSize=60&descAlign=50"alt="Dinidu Header" /> </p> 
 
 <h1 align="center"> 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=3F5EFB&center=true&vCenter=true&width=1050&lines=Site+Reliability+Engineer+Intern+@+WSO2+%7C+Manage+Services+%7C+AWS+%7C+CI%2FCD+%7C+Building+Scalable+and+Resilient+Systems+%7C+SRE" alt="Typing SVG" />
+<!-- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=3F5EFB&center=true&vCenter=true&width=1050&lines=Site+Reliability+Engineer+Intern+@+WSO2+%7C+Manage+Services+%7C+AWS+%7C+CI%2FCD+%7C+Building+Scalable+and+Resilient+Systems+%7C+SRE" alt="Typing SVG" /> -->
 
 📫 You can reach me at dinidusachintha3@gmail.com
 <h3 align="center">Connect with me ❤️‍🔥✨</h3>
@@ -17,9 +17,9 @@
     <a href="https://medium.com/@dinidusachintha" target="_blank" rel="noopener noreferrer">
       <img src="https://cdn4.iconfinder.com/data/icons/social-media-2210/24/Medium-512.png" width="48" height="48" alt="Medium" />
     </a>
-    <a href="https://www.hackerrank.com/profile/Dinidu21" target="_blank" rel="noopener noreferrer">
+    <!-- <a href="https://www.hackerrank.com/profile/Dinidu21" target="_blank" rel="noopener noreferrer">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/HackerRank_Icon-1000px.png/800px-HackerRank_Icon-1000px.png" alt="HackerRank" width="48" height="48" />
-    </a>
+    </a> -->
     <a href="https://leetcode.com/u/Dinidu21" target="_blank" rel="noopener noreferrer">
       <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/LeetCode_Logo_1.png" alt="LeetCode" width="48" height="48" />
     </a>
